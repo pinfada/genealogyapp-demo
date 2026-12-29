@@ -1,0 +1,21 @@
+{
+  "name": "genealogyapp",
+  "baseName": "base-3.3-r2",
+  "kernel": "https://pinfada.github.io/railsbox-assets/base-3.3-r2/base-3.3-r2-vmlinuz",
+  "initrd": "https://pinfada.github.io/railsbox-assets/base-3.3-r2/base-3.3-r2-initrd",
+  "disk": "https://pinfada.github.io/railsbox-assets/base-3.3-r2/base-3.3-r2.ext2.zst",
+  "diskSize": 1790967808,
+  "appDisk": "disks/genealogyapp-app-59b9c02c92d7.ext2.zst",
+  "appDiskSize": 536870912,
+  "cmdline": "root=/dev/sda rw console=ttyS0 init=/opt/rib/guest-init.sh net.ifnames=0 quiet loglevel=4",
+  "memoryMb": 1024,
+  "mountPath": "/genealogyapp-demo/app",
+  "database": "postgresql",
+  "builtAt": "2026-12-29T01:47:22Z",
+  "diskChunkSize": 4194304,
+  "appDiskChunkSize": 4194304,
+  "state": "disks/genealogyapp-split-state-d424f7fde404.bin.gz",
+  "stateFor": "2026-12-29T01:47:22Z",
+  "stateForAppDiskSha256": "59b9c02c92d71e4cb72d009b9551c1f7edad8a2b12f1c05342f46f07ceaa30cf",
+  "appDiskSha256": "59b9c02c92d71e4cb72d009b9551c1f7edad8a2b12f1c05342f46f07ceaa30cf"
+}
