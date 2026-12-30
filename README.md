@@ -4,6 +4,19 @@
 
 **→ [Ouvrir la démonstration](https://pinfada.github.io/genealogyapp-demo/)**
 
+## Se connecter
+
+Si l'écran de connexion s'affiche, utilisez le compte de démonstration :
+
+| | |
+| --- | --- |
+| **E-mail** | `dangote@example.test` |
+| **Mot de passe** | `Dangote2026!` |
+
+Ce compte est fictif et ne donne accès qu'à des données inventées pour la
+démonstration (la famille « Dangote & Dantata »). Il n'existe que dans votre
+copie, dans votre onglet.
+
 **Chaque visiteur peut lire le code Rails et les données embarqués dans la démonstration** — dépôt source `pinfada/GenealogyApp`.
 
 ## Ce que vous ouvrez
